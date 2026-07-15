@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+</head>
+
+<body>
+    <!--Start of Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+
+                <div class="logo-circle">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <div class="ms-2">
+                    <h5 class="m-0">What's For Dinner</h5>
+                    <small>Your daily meal inspiration</small>
+                </div>
+
+            </a>
+
+            <div class="d-flex align-items-center gap-4">
+
+                <i class="fa-regular fa-bookmark"></i>
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                <i class="fa-solid fa-gear"></i>
+
+                <img src="./images/user.jpg" class="user-img">
+
+            </div>
+
+        </div>
+    </nav>
+    <!-- End of Navbar -->
+
+
+    <!--Start of Main Card -->
+    <main class="container my-5">
+
+        <div class="meal-card">
+
+            <div class="row g-0">
+
+                <!-- Left Side  -->
+
+                <div class="col-lg-5">
+
+                    <div class="left-side">
+
+                        <div class="rating">
+
+                            ⭐
+                            <span id="mealRate">4.7</span>
+
+                            <small>
+                                (<span id="mealReviews">367</span> Reviews)
+                            </small>
+
+                        </div>
+
+                        <img src="./images/Teriyaki-Chicken-Bowls-SpendWithPennies-6.jpg" alt="" id="mealImage" class="meal-image">
+
+                        <div class="meal-details">
+
+                            <div>
+
+                                <i class="fa-regular fa-clock"></i>
+
+                                <p>Prep Time</p>
+
+                                <h6 id="prepTime">15 min</h6>
+
+                            </div>
+
+                            <div>
+
+                                <i class="fa-solid fa-fire"></i>
+
+                                <p>Cook Time</p>
+
+                                <h6 id="cookTime">20 min</h6>
+
+                            </div>
+
+                            <div>
+
+                                <i class="fa-solid fa-users"></i>
+
+                                <p>Servings</p>
+
+                                <h6 id="servings">2 People</h6>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Side  -->
+
+                <div class="col-lg-7">
+
+                    <div class="right-side">
+
+                        <!-- Header -->
+
+                        <div class="header">
+
+                            <div>
+
+                                <span class="badge bg-success-subtle text-success" id="difficulty">
+                                    Easy
+                                </span>
+
+                                <span class="badge bg-primary-subtle text-primary" id="category">
+                                    Asian
+                                </span>
+
+                                <h1 id="mealTitle">
+
+                                    Teriyaki Chicken Bowl
+
+                                </h1>
+
+                                <p id="mealDescription">
+
+                                    Sweet and savory chicken over rice with vegetables
+
+                                </p>
+
+                            </div>
+
+                            <div class="icons">
+
+                                <button>
+
+                                    <i class="fa-solid fa-bookmark"></i>
+
+                                </button>
+
+                                <button>
+
+                                    <i class="fa-solid fa-share-nodes"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Tabs -->
+
+                        <div class="tabs">
+
+                            <button class="tab active" id="ingredientsTab">
+
+                                <i class="fa-solid fa-list"></i>
+
+                                Ingredients
+
+                            </button>
+
+                            <button class="tab" id="instructionsTab">
+
+                                <i class="fa-solid fa-book-open"></i>
+
+                                Instructions
+
+                            </button>
+
+                            <button class="tab" id="nutritionTab">
+
+                                <i class="fa-solid fa-chart-pie"></i>
+
+                                Nutrition
+
+                            </button>
+
+                            <button class="tab" id="tipsTab">
+
+                                <i class="fa-solid fa-lightbulb"></i>
+
+                                Chef's Tips
+
+                            </button>
+
+                        </div>
+
+                        <!-- Content -->
+
+                        <div class="content-box">
+
+                            <div id="content">
+                            </div>
+
+                        </div>
+
+                        <!-- Button -->
+
+                        <button id="randomBtn">
+
+                            <i class="fa-solid fa-arrows-rotate"></i>
+
+                            Try Another Recipe
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+    <!-- End of Main Card -->
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
